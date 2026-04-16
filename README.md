@@ -1,16 +1,19 @@
-# React + Vite
+# StudySphere: User Productivity Analytics ⏱️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+*3rd Position at The Forge Hackathon (Meraz 6.0 x GDG - OpenLake)*
 
-Currently, two official plugins are available:
+## 📌 Product Overview
+StudySphere is a frontend productivity dashboard designed to optimize user workflows and quantify study habits. Built with React and Vite, it moves beyond a simple to-do list by acting as a behavioral analytics tool. The core value proposition is helping users understand *how* they work, not just *what* they have to do.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Key Features & Business Logic
+* **Focus Room (Session Analytics):** Tracks active engagement time versus idle time, calculating a custom "Focus Efficiency" score to give users immediate feedback on their productivity sessions.
+* **Dynamic Planner:** A task management interface designed to reduce cognitive load and improve daily task completion rates.
+* **Data Persistence & Privacy:** Utilizes optimized local storage hooks to ensure user data (history, metrics, and tasks) is retained across sessions without requiring external database hosting, ensuring zero-latency data access and total user privacy.
 
-## React Compiler
+## 🛠️ Tech Stack
+* **Frontend:** React, Vite, CSS Modules
+* **State Management & Storage:** Custom React Hooks (`useLocalStorage`), Context API
+* **Deployment:** Netlify
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+*Developed by [Kinshuk Gupta](https://www.linkedin.com/in/kinshukgupta18/) | B.Tech in Data Science & AI, IIT Bhilai*
